@@ -23,11 +23,7 @@ If you already cloned the repo, you can initialize submodules with:
 
 You need to change the target devices sandbox to XDKS.1, and sign in with any Xbox Live enabled account.
 
-For details on how to change sandbox for developers in the Xbox Live Creators Program, see: https://docs.microsoft.com/en-us/windows/uwp/xbox-live/get-started-with-creators/xbox-live-sandboxes-creators
-
-For details on how to change sandbox for developers in ID@Xbox Program, see:
-https://docs.microsoft.com/en-us/windows/uwp/xbox-live/xbox-live-sandboxes
-
+For instructions on switching sandboxes on PC or console, see the [Xbox services sandboxes overview](https://learn.microsoft.com/gaming/gdk/docs/services/fundamentals/sandboxes/live-setup-sandbox).
 
 ## Contribute Back!
 
